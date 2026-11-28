@@ -1,0 +1,6 @@
+{
+  "name": "Narsa Bag Counter",
+  "description": "Mobile-first offline-ready PWA for counting Narsa Bag distributions at Puliyam Pokkar Appa Kaburadi with live summaries, CSV export, and A4 PDF reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
